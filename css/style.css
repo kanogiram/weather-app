@@ -1,0 +1,99 @@
+
+/* BEGIN Anese Kastrati. */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    min-height: 100vh;
+}
+
+.navbar {
+    background-color: #172b4d !important;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    letter-spacing: 0.3px;
+}
+
+.nav-link {
+    margin-left: 12px;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #75c9f5 !important;
+}
+
+main {
+    min-height: 75vh;
+}
+
+header h1 {
+    font-weight: 700;
+    color: #172b4d;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+#city-search {
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+#city-input {
+    padding: 12px;
+}
+
+#search-button {
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+section h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #172b4d;
+}
+
+#current-weather,
+#forecast,
+#temperature-chart,
+#favorites {
+    padding: 20px 0;
+}
+
+footer {
+    background-color: #172b4d !important;
+    line-height: 1.8;
+}
+
+footer h5 {
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    section h2 {
+        font-size: 1.35rem;
+    }
+
+    .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
+
+/* END Anese Kastrati. */
